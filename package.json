@@ -40,7 +40,7 @@
     "test:e2e": "node --test --test-concurrency=1 \"test/e2e/*.test.js\""
   },
   "dependencies": {
-    "@axe-core/playwright": "^4.14.0"
+    "@axe-core/playwright": "^4.14.1"
   },
   "peerDependencies": {
     "@playwright/test": ">=1.50.0"
